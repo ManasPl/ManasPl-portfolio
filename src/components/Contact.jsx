@@ -17,7 +17,7 @@ export default function Contact() {
         </p>
         <div className="contact-links reveal" ref={linksRef}>
           <a className="btn btn-primary" href="mailto:manaspal9827@gmail.com">manaspal9827@gmail.com</a>
-          <a className="btn btn-ghost" href="tel:8319901771">+91 8319901771</a>
+          <a className="btn btn-ghost" href="tel:+918319901771">+91 8319901771</a>
           <a className="btn btn-ghost" href="https://www.linkedin.com/in/manaspl/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
           <a className="btn btn-ghost" href="https://github.com/ManasPl" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
         </div>

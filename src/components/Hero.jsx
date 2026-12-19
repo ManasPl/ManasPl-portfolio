@@ -37,10 +37,7 @@ const FLOW_NODES = [
     step: '04',
     title: 'Data Layer — BigQuery / Redshift',
     impact: true,
-    chips: [
-      { text: 'Cost ↓ 20%', amber: true },
-      { text: 'Ad relevancy ↑', amber: false },
-    ],
+    chips: [{ text: 'Cost ↓ 20%', amber: true }],
   },
   {
     step: '05',
