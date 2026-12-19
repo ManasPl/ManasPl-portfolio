@@ -3,11 +3,11 @@ import useReveal from '../useReveal.js'
 const JOBS = [
   {
     role: 'Software Engineer',
-    date: 'May 2025 — Present',
+    date: 'May 2025 — August 2026',
     org: 'Osmos by OnlineSales.ai · Performance Engineering',
     intro: (
       <>
-        Own backend features end-to-end — from design through production
+        Owned backend features end-to-end — from design through production
         monitoring — on a retail-media/ad-tech platform. Work spans ranking
         algorithms, ETL pipeline architecture, caching design, and the monitoring
         layer that keeps all of it honest in production.
@@ -18,8 +18,9 @@ const JOBS = [
       <>Designed a <b>keyword-to-category prediction pipeline</b> with a fallback path to the legacy system, and redesigned the Redis storage layout for keyword-to-category mappings — result: +0.5 CTR on the pilot client with no RR loss, and ~20% Redis memory reduction across all clients on rollout.</>,
       <>Led the Performance team's portion of a cross-team <b>Redshift → BigQuery migration</b> — rewrote queries for BigQuery-native execution, refactored ETL workflows, and shipped an automated parity-validation framework that diffs on primary keys/emails. In the process, identified and fixed legacy code issues the framework surfaced, driving up to 20% lower pipeline execution time and cloud cost.</>,
       <>Built, solo end-to-end, a <b>business-logic monitoring system</b> that catches silent failures invisible to standard service/data monitors — undersized models, malformed or out-of-range inputs, logically incorrect algorithm output — cutting RCA turnaround for leadership escalations by ~50%.</>,
-      <>Built the budget-pacing logic for a new campaign-group hierarchy layer introduced to support a major enterprise client (PayPal) onboarding, ensuring correct behavior across both single-campaign and grouped-campaign configurations.</>,
-      <>Built automated frameworks for ETL validation, API monitoring, and QA regression; rotate through production on-call, triaging pipeline failures and driving root-cause analysis.</>,
+      <>Built a <b>budget-pacing algorithm</b> that analyzes real-time traffic trends to throttle spend and prevent budget exhaustion during peak hours — including for a new campaign-group hierarchy layer introduced to support a major enterprise client onboarding — working correctly across both single-campaign and grouped-campaign configurations.</>,
+      <>Built automated frameworks for ETL validation, API monitoring, and QA regression; rotated through production on-call, triaging pipeline failures and driving root-cause analysis.</>,
+      <>Mentored interns and junior engineers on backend development, debugging, and system design.</>,
     ],
   },
   {

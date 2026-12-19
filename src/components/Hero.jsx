@@ -37,10 +37,7 @@ const FLOW_NODES = [
     step: '04',
     title: 'Data Layer — BigQuery / Redshift',
     impact: true,
-    chips: [
-      { text: 'Cost ↓ 20%', amber: true },
-      { text: 'Ad relevancy ↑', amber: false },
-    ],
+    chips: [{ text: 'Cost ↓ 20%', amber: true }],
   },
   {
     step: '05',
@@ -74,9 +71,9 @@ export default function Hero() {
 
         <p className="subhead">
           I'm <b>Manas Pal</b>, a Software Engineer designing high-throughput backend
-          services, ETL pipelines, and distributed data infrastructure. Currently
-          applying that at <b>Osmos by OnlineSales.ai</b>, in the ad-tech / retail-media
-          domain — building systems that serve <b>100s of millions of requests</b> a day.
+          services, ETL pipelines, and distributed data infrastructure. Most recently
+          at <b>Osmos by OnlineSales.ai</b>, in the ad-tech / retail-media domain —
+          building systems that serve <b>100s of millions of requests</b> a day.
         </p>
 
         <div className="tagrow" style={{ marginBottom: 28 }}>

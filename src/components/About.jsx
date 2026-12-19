@@ -17,11 +17,11 @@ export default function About() {
         </p>
         <p className="about-text">
           I started as a Technical Intern at Osmos by OnlineSales.ai and converted to
-          a full-time Software Engineer role, where I now own backend features
+          a full-time Software Engineer role, where I owned backend features
           end-to-end — from design through production monitoring — on a retail-media
-          platform serving 100s of millions of ad requests. Along the way I've built
+          platform serving 100s of millions of ad requests. Along the way I built
           prediction pipelines, led a database migration, and built a monitoring
-          system from scratch that's saved my team real debugging time.
+          system from scratch that saved the team real debugging time.
         </p>
         <p className="about-text" style={{ marginBottom: 0 }}>
           Outside of work, I'm usually at the gym, on a trek, or losing badly at

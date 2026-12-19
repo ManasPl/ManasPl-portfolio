@@ -4,12 +4,12 @@ const GROUPS = [
   {
     heading: 'Languages & Backend',
     domain: false,
-    tags: ['Python', 'Java', 'JavaScript', 'SQL', 'Node.js', 'Flask', 'FastAPI', 'REST APIs', 'Microservices'],
+    tags: ['Python', 'Java', 'JavaScript', 'Ruby', 'C++', 'SQL', 'Node.js', 'Flask', 'FastAPI', 'REST APIs', 'Microservices'],
   },
   {
     heading: 'Data & Distributed Infra',
     domain: false,
-    tags: ['Google BigQuery', 'Amazon Redshift', 'Redis', 'MySQL', 'MongoDB', 'ETL Pipelines', 'AWS', 'GCP', 'Docker', 'Kubernetes'],
+    tags: ['Google BigQuery', 'Amazon Redshift', 'Apache Solr', 'Redis', 'MySQL', 'MongoDB', 'ETL Pipelines', 'Data Warehousing', 'OLAP / OLTP', 'AWS', 'GCP', 'Docker', 'Kubernetes', 'CI/CD'],
   },
   {
     heading: 'Applied Domain — Ad-Tech / Retail Media',
