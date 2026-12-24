@@ -14,7 +14,7 @@ const GROUPS = [
   {
     heading: 'Applied Domain — Ad-Tech / Retail Media',
     domain: true,
-    tags: ['Retail Media', 'Ad-Serving', 'Programmatic Advertising', 'Real-Time Bidding', 'Ranking Algorithms'],
+    tags: ['Retail Media', 'Ad-Serving', 'Ranking Algorithms'],
   },
   {
     heading: 'ML / AI',

@@ -25,14 +25,14 @@ const PROJECTS = [
   },
   {
     title: 'lsm-kv',
-    desc: 'An LSM-tree key-value store from scratch in Python: WAL, skip list, SSTables, bloom filters, compaction, Redis protocol.',
+    desc: 'An LSM-tree key-value store from scratch in Python: WAL, skip list, SSTables, bloom filters, compaction, Redis protocol. Crash-tested: 0 acknowledged writes lost across 90 SIGKILLs; 26,455 durable writes/s with group commit.',
     stack: ['Python', 'LSM-tree'],
     url: 'https://github.com/ManasPl/lsm-kv',
     demoUrl: null,
   },
   {
     title: 'devdocs-search',
-    desc: 'Web crawler and search engine for developer docs, with its own inverted index and BM25 in Postgres.',
+    desc: 'Web crawler and search engine for developer docs, with its own inverted index and BM25 in Postgres. Over 2,644 indexed pages: Hit@3 96%, p95 query time 17 ms.',
     stack: ['Python', 'PostgreSQL', 'BM25'],
     url: 'https://github.com/ManasPl/devdocs-search',
     demoUrl: null,
