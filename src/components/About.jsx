@@ -16,12 +16,16 @@ export default function About() {
           monitoring — the plumbing that has to hold up when things get busy.
         </p>
         <p className="about-text">
-          I started as a Technical Intern at Osmos by OnlineSales.ai and converted to
-          a full-time Software Engineer role, where I owned backend features
-          end-to-end — from design through production monitoring — on a retail-media
-          platform serving 100s of millions of ad requests. Along the way I built
-          prediction pipelines, led a database migration, and built a monitoring
-          system from scratch that saved the team real debugging time.
+          I spent about 2 years 3 months at Osmos by OnlineSales.ai — starting as a
+          Technical Intern and converting to a full-time Software Engineer — on an
+          ad-tech platform handling hundreds of millions of requests at P95 latency of
+          100–150 ms. I worked on ETL pipelines, a Redshift-to-BigQuery migration,
+          budget pacing, Redis tuning and production monitoring.
+        </p>
+        <p className="about-text">
+          I also build side projects where I try to get the hard backend parts right,
+          and measure them. I am open to backend and data engineering roles and
+          available immediately.
         </p>
         <p className="about-text" style={{ marginBottom: 0 }}>
           Outside of work, I'm usually at the gym, on a trek, or losing badly at

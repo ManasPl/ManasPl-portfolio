@@ -20,6 +20,7 @@ const JOBS = [
       <>Built, solo end-to-end, a <b>business-logic monitoring system</b> that catches silent failures invisible to standard service/data monitors — undersized models, malformed or out-of-range inputs, logically incorrect algorithm output — cutting RCA turnaround for leadership escalations by ~50%.</>,
       <>Built a <b>budget-pacing algorithm</b> that analyzes real-time traffic trends to throttle spend and prevent budget exhaustion during peak hours — including for a new campaign-group hierarchy layer introduced to support a major enterprise client onboarding — working correctly across both single-campaign and grouped-campaign configurations.</>,
       <>Built automated frameworks for ETL validation, API monitoring, and QA regression; rotated through production on-call, triaging pipeline failures and driving root-cause analysis.</>,
+      <>Built <b>LLM-based agents</b> for internal workflows, including a client-ticket handling agent that reduced client tickets by ~40%.</>,
       <>Mentored interns and junior engineers on backend development, debugging, and system design.</>,
     ],
   },
