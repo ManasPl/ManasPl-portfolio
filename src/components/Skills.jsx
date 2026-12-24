@@ -4,12 +4,12 @@ const GROUPS = [
   {
     heading: 'Languages & Backend',
     domain: false,
-    tags: ['Python', 'Java', 'JavaScript', 'Ruby', 'C++', 'SQL', 'Node.js', 'Flask', 'FastAPI', 'REST APIs', 'Microservices'],
+    tags: ['Python', 'Java', 'JavaScript', 'TypeScript', 'SQL', 'Ruby', 'C++', 'Node.js', 'NestJS', 'FastAPI', 'Flask', 'REST APIs', 'Microservices', 'BullMQ'],
   },
   {
     heading: 'Data & Distributed Infra',
     domain: false,
-    tags: ['Google BigQuery', 'Amazon Redshift', 'Apache Solr', 'Redis', 'MySQL', 'MongoDB', 'ETL Pipelines', 'Data Warehousing', 'OLAP / OLTP', 'AWS', 'GCP', 'Docker', 'Kubernetes', 'CI/CD'],
+    tags: ['Google BigQuery', 'Amazon Redshift', 'PostgreSQL', 'Redis', 'MySQL', 'MongoDB', 'Apache Solr', 'Hadoop MapReduce', 'ETL Pipelines', 'Data Warehousing', 'OLAP / OLTP', 'GCP (Cloud Run)', 'AWS', 'Docker', 'Kubernetes', 'CI/CD'],
   },
   {
     heading: 'Applied Domain — Ad-Tech / Retail Media',
@@ -19,7 +19,7 @@ const GROUPS = [
   {
     heading: 'ML / AI',
     domain: false,
-    tags: ['Machine Learning', 'Deep Learning', 'NLP', 'PyTorch'],
+    tags: ['LLM agents', 'Machine Learning', 'Deep Learning', 'NLP', 'PyTorch'],
   },
 ]
 

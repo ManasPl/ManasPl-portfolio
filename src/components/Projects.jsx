@@ -57,7 +57,7 @@ const PROJECTS = [
     stack: ['Raspberry Pi', 'YOLO', 'WebSocket'],
     url: 'https://github.com/ManasPl/dl-autonomous-vehicle',
     demoUrl: null,
-    note: 'hardware project — see demo video, not a hosted live demo',
+    note: 'hardware project — no hosted demo',
   },
 ]
 

@@ -22,9 +22,8 @@ const FLOW_NODES = [
     impact: true,
     chips: [
       { text: 'CTR +0.5', amber: true },
-      { text: 'RR ↑', amber: true },
-      { text: 'Ad Revenue ↑', amber: true },
-      { text: 'Ad relevancy ↑', amber: true },
+      { text: 'Brand coverage 2×', amber: true },
+      { text: 'P95 100–150 ms', amber: true },
     ],
   },
   {
@@ -37,15 +36,18 @@ const FLOW_NODES = [
     step: '04',
     title: 'Data Layer — BigQuery / Redshift',
     impact: true,
-    chips: [{ text: 'Cost ↓ 20%', amber: true }],
+    chips: [
+      { text: 'Run time & cost −20%', amber: true },
+      { text: 'Compute −40%', amber: true },
+    ],
   },
   {
     step: '05',
-    title: 'Monitoring & RCA',
+    title: 'Monitoring & LLM agents',
     impact: true,
     chips: [
       { text: 'RCA time −50%', amber: true },
-      { text: 'Client Tickets ↓40%', amber: true },
+      { text: 'Client tickets −40%', amber: true },
     ],
   },
 ]
@@ -57,10 +59,10 @@ const RESUME_URL = `${import.meta.env.BASE_URL}Manas_Pal_Resume.pdf`
 
 export default function Hero() {
   return (
-    <header className="hero">
+    <header className="hero" id="top">
       <div className="wrap">
         <div className="eyebrow">
-          <span className="dot"></span> AVAILABLE FOR OPPORTUNITIES
+          <span className="dot"></span> OPEN TO WORK · AVAILABLE IMMEDIATELY
         </div>
 
         <h1>

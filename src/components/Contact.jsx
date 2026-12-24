@@ -12,8 +12,8 @@ export default function Contact() {
         <div className="sectionlabel reveal" style={{ justifyContent: 'center', display: 'flex' }} ref={labelRef}>// stage: deploy</div>
         <h2 className="reveal" ref={headingRef}>Let's build something reliable.</h2>
         <p className="reveal" ref={textRef}>
-          Open to backend and distributed-systems roles — in ad-tech/retail-media or
-          beyond. Based in Pune, open to remote and relocation.
+          Open to backend and data engineering roles, available immediately. Based in
+          Pune, open to remote and relocation.
         </p>
         <div className="contact-links reveal" ref={linksRef}>
           <a className="btn btn-primary" href="mailto:manaspal9827@gmail.com">manaspal9827@gmail.com</a>
